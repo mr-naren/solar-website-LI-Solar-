@@ -329,3 +329,14 @@ document.querySelectorAll(".nav-links a").forEach((link) => {
     }
   });
 });
+
+gsap.to(".hero", {
+  backgroundPosition: "50% 60%",
+  ease: "none",
+  scrollTrigger: {
+    trigger: ".hero",
+    start: "top top",
+    end: "bottom top",
+    scrub: true,
+  },
+});
